@@ -3,7 +3,7 @@ module github.com/nox-hq/nox-plugin-depconfusion
 go 1.27.5
 
 require (
-	github.com/nox-hq/nox v1.71.0
+	github.com/nox-hq/nox v1.72.1
 	google.golang.org/grpc v1.86.0
 	google.golang.org/protobuf v1.36.12
 )
